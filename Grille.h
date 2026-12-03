@@ -16,6 +16,8 @@ public :
 	bool Finish();
 	void Affiche(bool cacher)const;
 
+	Grille();
+
 private :
 	vector<Batteau> flotte;
 	vector<vector<int>> mat;
