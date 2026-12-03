@@ -54,7 +54,7 @@ int Grille::TestHit(int l, int c) {
 }
 
 
-bool Grille::Finish(){
+bool Grille::Finish() const{
 	for (const Batteau& b : flotte) {
 		if (!b.TestFinish()) {
 			return false;

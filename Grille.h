@@ -13,7 +13,7 @@ public :
 
 	bool Ajoute(const Batteau& b, int taille);
 	Resultat Play(int l, int c);
-	bool Finish();
+	bool Finish() const;
 	void Affiche(bool cacher)const;
 
 	Grille();
