@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  Commandes SourceMonitor (https://www.derpaul.net/SourceMonitor/) pour mesurer le code.
+  Lancer (depuis n'importe ou) :
+    "C:\Program Files (x86)\SourceMonitor\SourceMonitor.exe" /C documentation\metriques\sourcemonitor.xml
+  Tous les chemins sont relatifs a ce fichier. Ajoute (ou remplace) le point de controle "Apres"
+  dans BattleShips.smp, puis exporte les resultats de tous les points de controle.
+-->
+<sourcemonitor_commands>
+    <write_log>true</write_log>
+    <command>
+        <project_file_wrt_script>BattleShips.smp</project_file_wrt_script>
+        <project_language>C++</project_language>
+        <source_directory>..\..</source_directory>
+        <include_subdirectories>false</include_subdirectories>
+        <parse_utf8_files>True</parse_utf8_files>
+        <file_extensions>*.h,*.cpp</file_extensions>
+        <checkpoint_name>Apres</checkpoint_name>
+        <export>
+            <export_file>resultats.csv</export_file>
+            <export_type>3 (project details as CSV)</export_type>
+        </export>
+    </command>
+    <command>
+        <project_file_wrt_script>BattleShips.smp</project_file_wrt_script>
+        <export>
+            <export_file>resume.xml</export_file>
+            <export_type>1 (project summary as XML)</export_type>
+            <export_all_checkpoints />
+        </export>
+    </command>
+    <command>
+        <project_file_wrt_script>BattleShips.smp</project_file_wrt_script>
+        <export>
+            <export_file>resultats.xml</export_file>
+            <export_type>2 (project details as XML)</export_type>
+            <export_option>Include method metrics: option 3</export_option>
+            <export_all_checkpoints />
+        </export>
+    </command>
+</sourcemonitor_commands>

@@ -1,0 +1,167 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>BattleShips:  Fichier source de Batteau.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">BattleShips
+   </div>
+   <div id="projectbrief">Bataille navale en console a deux joueurs</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Recherche" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_batteau_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Batteau.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_batteau_8h.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span></div>
+<div class="foldopen" id="foldopen00013" data-start="{" data-end="};">
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="class_batteau.html">   13</a></span><span class="keyword">class </span><a class="code hl_function" href="class_batteau.html#a00f7cf4e6c14305e6ea2a52a97c54a79">Batteau</a></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>{</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_function" href="class_batteau.html#a00f7cf4e6c14305e6ea2a52a97c54a79">Batteau</a>(<span class="keywordtype">int</span> <a class="code hl_variable" href="class_batteau.html#a1178e5b476fbae658b2f2099591317b6">l1</a>, <span class="keywordtype">int</span> <a class="code hl_variable" href="class_batteau.html#a8c1a6158555d5f7aeb51ec4f875c7c78">c1</a>, <span class="keywordtype">int</span> <a class="code hl_variable" href="class_batteau.html#ace891491e4d578b66f8868fc3bd96411">l2</a>, <span class="keywordtype">int</span> <a class="code hl_variable" href="class_batteau.html#a4eb1aad35d0b9c671fe4a5a42c81e1ea">c2</a>);</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_batteau.html#a0ccd759aa91fdb9abd8bf6c50b60e64e">Taille</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_batteau.html#a67bb5ddb39cac2475740b996a24f51df">Case</a>(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span>&amp; l, <span class="keywordtype">int</span>&amp; c) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_batteau.html#a1b73111b1a122b6baa27011fa4f9808f">TestValid</a>(<span class="keywordtype">int</span> taille, <span class="keywordtype">int</span> n) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_batteau.html#a2f15de011e722a82741d098a017b3001">Contient</a>(<span class="keywordtype">int</span> l, <span class="keywordtype">int</span> c) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_batteau.html#a66ef79d501079550ba6fc48bde430d07">TestHit</a>(<span class="keywordtype">int</span> l, <span class="keywordtype">int</span> c);</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_batteau.html#ae41cf095aa287caa5ce116a508ef1a8b">TestFinish</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="class_batteau.html#a1178e5b476fbae658b2f2099591317b6">   70</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_batteau.html#a1178e5b476fbae658b2f2099591317b6">l1</a>; </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno"><a class="line" href="class_batteau.html#a8c1a6158555d5f7aeb51ec4f875c7c78">   71</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_batteau.html#a8c1a6158555d5f7aeb51ec4f875c7c78">c1</a>; </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="class_batteau.html#ace891491e4d578b66f8868fc3bd96411">   72</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_batteau.html#ace891491e4d578b66f8868fc3bd96411">l2</a>; </div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="class_batteau.html#a4eb1aad35d0b9c671fe4a5a42c81e1ea">   73</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_batteau.html#a4eb1aad35d0b9c671fe4a5a42c81e1ea">c2</a>; </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="class_batteau.html#a8f221de208379ff8878cc8f1bed51743">   74</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_batteau.html#a8f221de208379ff8878cc8f1bed51743">hits</a> = 0; </div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>};</div>
+</div>
+<div class="ttc" id="aclass_batteau_html_a00f7cf4e6c14305e6ea2a52a97c54a79"><div class="ttname"><a href="class_batteau.html#a00f7cf4e6c14305e6ea2a52a97c54a79">Batteau::Batteau</a></div><div class="ttdeci">Batteau(int l1, int c1, int l2, int c2)</div><div class="ttdoc">Cree un bateau entre deux cases, dans n&#39;importe quel ordre.</div><div class="ttdef"><b>Définition</b> Batteau.cpp:10</div></div>
+<div class="ttc" id="aclass_batteau_html_a0ccd759aa91fdb9abd8bf6c50b60e64e"><div class="ttname"><a href="class_batteau.html#a0ccd759aa91fdb9abd8bf6c50b60e64e">Batteau::Taille</a></div><div class="ttdeci">int Taille() const</div><div class="ttdoc">Nombre de cases occupees par le bateau.</div><div class="ttdef"><b>Définition</b> Batteau.cpp:15</div></div>
+<div class="ttc" id="aclass_batteau_html_a1178e5b476fbae658b2f2099591317b6"><div class="ttname"><a href="class_batteau.html#a1178e5b476fbae658b2f2099591317b6">Batteau::l1</a></div><div class="ttdeci">int l1</div><div class="ttdoc">Ligne de la premiere case (la plus petite).</div><div class="ttdef"><b>Définition</b> Batteau.h:70</div></div>
+<div class="ttc" id="aclass_batteau_html_a1b73111b1a122b6baa27011fa4f9808f"><div class="ttname"><a href="class_batteau.html#a1b73111b1a122b6baa27011fa4f9808f">Batteau::TestValid</a></div><div class="ttdeci">bool TestValid(int taille, int n) const</div><div class="ttdoc">Verifie que le bateau est droit, de la bonne taille et dans la grille.</div><div class="ttdef"><b>Définition</b> Batteau.cpp:28</div></div>
+<div class="ttc" id="aclass_batteau_html_a2f15de011e722a82741d098a017b3001"><div class="ttname"><a href="class_batteau.html#a2f15de011e722a82741d098a017b3001">Batteau::Contient</a></div><div class="ttdeci">bool Contient(int l, int c) const</div><div class="ttdoc">Indique si une case fait partie du bateau.</div><div class="ttdef"><b>Définition</b> Batteau.cpp:34</div></div>
+<div class="ttc" id="aclass_batteau_html_a4eb1aad35d0b9c671fe4a5a42c81e1ea"><div class="ttname"><a href="class_batteau.html#a4eb1aad35d0b9c671fe4a5a42c81e1ea">Batteau::c2</a></div><div class="ttdeci">int c2</div><div class="ttdoc">Colonne de la derniere case.</div><div class="ttdef"><b>Définition</b> Batteau.h:73</div></div>
+<div class="ttc" id="aclass_batteau_html_a66ef79d501079550ba6fc48bde430d07"><div class="ttname"><a href="class_batteau.html#a66ef79d501079550ba6fc48bde430d07">Batteau::TestHit</a></div><div class="ttdeci">bool TestHit(int l, int c)</div><div class="ttdoc">Enregistre un tir : compte un coup si la case est sur le bateau.</div><div class="ttdef"><b>Définition</b> Batteau.cpp:39</div></div>
+<div class="ttc" id="aclass_batteau_html_a67bb5ddb39cac2475740b996a24f51df"><div class="ttname"><a href="class_batteau.html#a67bb5ddb39cac2475740b996a24f51df">Batteau::Case</a></div><div class="ttdeci">void Case(int i, int &amp;l, int &amp;c) const</div><div class="ttdoc">Donne la i-eme case du bateau, en partant de sa premiere case.</div><div class="ttdef"><b>Définition</b> Batteau.cpp:20</div></div>
+<div class="ttc" id="aclass_batteau_html_a8c1a6158555d5f7aeb51ec4f875c7c78"><div class="ttname"><a href="class_batteau.html#a8c1a6158555d5f7aeb51ec4f875c7c78">Batteau::c1</a></div><div class="ttdeci">int c1</div><div class="ttdoc">Colonne de la premiere case (la plus petite).</div><div class="ttdef"><b>Définition</b> Batteau.h:71</div></div>
+<div class="ttc" id="aclass_batteau_html_a8f221de208379ff8878cc8f1bed51743"><div class="ttname"><a href="class_batteau.html#a8f221de208379ff8878cc8f1bed51743">Batteau::hits</a></div><div class="ttdeci">int hits</div><div class="ttdoc">Nombre de coups recus.</div><div class="ttdef"><b>Définition</b> Batteau.h:74</div></div>
+<div class="ttc" id="aclass_batteau_html_ace891491e4d578b66f8868fc3bd96411"><div class="ttname"><a href="class_batteau.html#ace891491e4d578b66f8868fc3bd96411">Batteau::l2</a></div><div class="ttdeci">int l2</div><div class="ttdoc">Ligne de la derniere case.</div><div class="ttdef"><b>Définition</b> Batteau.h:72</div></div>
+<div class="ttc" id="aclass_batteau_html_ae41cf095aa287caa5ce116a508ef1a8b"><div class="ttname"><a href="class_batteau.html#ae41cf095aa287caa5ce116a508ef1a8b">Batteau::TestFinish</a></div><div class="ttdeci">bool TestFinish() const</div><div class="ttdoc">Indique si le bateau est coule.</div><div class="ttdef"><b>Définition</b> Batteau.cpp:47</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="_batteau_8h.html">Batteau.h</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
