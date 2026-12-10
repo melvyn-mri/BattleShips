@@ -1,0 +1,16 @@
+# Configuration Doxygen (https://www.doxygen.nl). Generer la doc : doxygen Doxyfile
+# Seules les options qui different des valeurs par defaut sont listees.
+PROJECT_NAME           = "BattleShips"
+PROJECT_BRIEF          = "Bataille navale en console a deux joueurs"
+OUTPUT_LANGUAGE        = French
+OUTPUT_DIRECTORY       = docs
+INPUT                  = .
+FILE_PATTERNS          = *.h *.cpp
+RECURSIVE              = NO
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+WARN_IF_UNDOCUMENTED   = YES
+GENERATE_HTML          = YES
+# PDF : passer a YES puis lancer make.bat dans docs/latex (necessite LaTeX)
+GENERATE_LATEX         = NO
