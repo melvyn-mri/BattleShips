@@ -6,7 +6,7 @@
         <mxCell id="1" parent="0" />
 
         <mxCell id="sys" value="BattleShips (application console)" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="140" y="40" width="560" height="500" as="geometry" />
+          <mxGeometry x="140" y="40" width="580" height="500" as="geometry" />
         </mxCell>
 
         <mxCell id="j1" value="Joueur 1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
@@ -20,7 +20,7 @@
           <mxGeometry x="190" y="90" width="140" height="70" as="geometry" />
         </mxCell>
         <mxCell id="emplac" value="Saisir case de début et de fin" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="480" y="70" width="160" height="70" as="geometry" />
+          <mxGeometry x="480" y="70" width="200" height="70" as="geometry" />
         </mxCell>
         <mxCell id="valid" value="Valider le placement&lt;br&gt;(taille, ligne droite, pas de chevauchement)" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="480" y="160" width="180" height="80" as="geometry" />
@@ -30,7 +30,7 @@
           <mxGeometry x="190" y="300" width="140" height="70" as="geometry" />
         </mxCell>
         <mxCell id="voir" value="Voir sa grille et la grille adverse" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="480" y="250" width="170" height="70" as="geometry" />
+          <mxGeometry x="480" y="250" width="200" height="70" as="geometry" />
         </mxCell>
         <mxCell id="viser" value="Choisir une case à viser" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="480" y="335" width="170" height="70" as="geometry" />

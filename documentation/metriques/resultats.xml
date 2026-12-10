@@ -1,0 +1,728 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<sourcemonitor_metrics>
+  <project version="3.5">
+    <project_name>BattleShips</project_name>
+    <project_directory>C:\Users\lassi\BattleShips</project_directory>
+    <project_language>C++</project_language>
+    <ignore_headers_footers>false</ignore_headers_footers>
+    <export_raw_numbers>false</export_raw_numbers>
+    <checkpoints checkpoint_count="2">
+      <metric_names name_count="15">
+        <metric_name id="M0" type="number">Lines</metric_name>
+        <metric_name id="M1" type="number">Statements</metric_name>
+        <metric_name id="M2" type="percent" divisor="M1">Percent Branch Statements</metric_name>
+        <metric_name id="M3" type="percent" divisor="M0">Percent Lines with Comments</metric_name>
+        <metric_name id="M4" type="number">Classes Defined</metric_name>
+        <metric_name id="M5" type="ratio" divisor="M4">Methods Implemented per Class</metric_name>
+        <metric_name id="M6" type="ratio" divisor="M5">Average Statements per Method</metric_name>
+        <metric_name id="M7" type="string">Line Number of Most Complex Method</metric_name>
+        <metric_name id="M8" type="string">Name of Most Complex Method</metric_name>
+        <metric_name id="M9" type="maximum">Maximum Complexity</metric_name>
+        <metric_name id="M10" type="string">Line Number of Deepest Block</metric_name>
+        <metric_name id="M11" type="maximum">Maximum Block Depth</metric_name>
+        <metric_name id="M12" type="average" values="block_depths">Average Block Depth</metric_name>
+        <metric_name id="M13" type="average">Average Complexity</metric_name>
+        <metric_name id="M14" type="string">Functions</metric_name>
+      </metric_names>
+      <checkpoint checkpoint_name="Apres" checkpoint_date="2026-12-10" ignore_blank_lines="false" modified_complexity="false">
+        <files file_count="7">
+          <file file_name="Batteau.h">
+            <metrics metric_count="15">
+              <metric id="M0">75</metric>
+              <metric id="M1">13</metric>
+              <metric id="M2">0.0</metric>
+              <metric id="M3">72.0</metric>
+              <metric id="M4">1</metric>
+              <metric id="M5">0.00</metric>
+              <metric id="M6">0.0</metric>
+              <metric id="M7"></metric>
+              <metric id="M8"></metric>
+              <metric id="M9">0</metric>
+              <metric id="M10">23</metric>
+              <metric id="M11">1</metric>
+              <metric id="M12">0.92</metric>
+              <metric id="M13">0.00</metric>
+              <metric id="M14">0</metric>
+            </metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">1</block_depth>
+              <block_depth level="1">12</block_depth>
+              <block_depth level="2">0</block_depth>
+              <block_depth level="3">0</block_depth>
+              <block_depth level="4">0</block_depth>
+              <block_depth level="5">0</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+          <file file_name="Grille.h">
+            <metrics metric_count="15">
+              <metric id="M0">93</metric>
+              <metric id="M1">16</metric>
+              <metric id="M2">0.0</metric>
+              <metric id="M3">64.5</metric>
+              <metric id="M4">1</metric>
+              <metric id="M5">0.00</metric>
+              <metric id="M6">0.0</metric>
+              <metric id="M7"></metric>
+              <metric id="M8"></metric>
+              <metric id="M9">0</metric>
+              <metric id="M10">18</metric>
+              <metric id="M11">1</metric>
+              <metric id="M12">0.81</metric>
+              <metric id="M13">0.00</metric>
+              <metric id="M14">0</metric>
+            </metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">3</block_depth>
+              <block_depth level="1">13</block_depth>
+              <block_depth level="2">0</block_depth>
+              <block_depth level="3">0</block_depth>
+              <block_depth level="4">0</block_depth>
+              <block_depth level="5">0</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+          <file file_name="Partie.h">
+            <metrics metric_count="15">
+              <metric id="M0">46</metric>
+              <metric id="M1">8</metric>
+              <metric id="M2">0.0</metric>
+              <metric id="M3">60.9</metric>
+              <metric id="M4">1</metric>
+              <metric id="M5">0.00</metric>
+              <metric id="M6">0.0</metric>
+              <metric id="M7"></metric>
+              <metric id="M8"></metric>
+              <metric id="M9">0</metric>
+              <metric id="M10">17</metric>
+              <metric id="M11">1</metric>
+              <metric id="M12">0.75</metric>
+              <metric id="M13">0.00</metric>
+              <metric id="M14">0</metric>
+            </metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">2</block_depth>
+              <block_depth level="1">6</block_depth>
+              <block_depth level="2">0</block_depth>
+              <block_depth level="3">0</block_depth>
+              <block_depth level="4">0</block_depth>
+              <block_depth level="5">0</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+          <file file_name="Batteau.cpp">
+            <metrics metric_count="15">
+              <metric id="M0">50</metric>
+              <metric id="M1">23</metric>
+              <metric id="M2">13.0</metric>
+              <metric id="M3">12.0</metric>
+              <metric id="M4">0</metric>
+              <metric id="M5">7.00</metric>
+              <metric id="M6">2.0</metric>
+              <metric id="M7">20</metric>
+              <metric id="M8">Batteau::Case()</metric>
+              <metric id="M9">3</metric>
+              <metric id="M10">42</metric>
+              <metric id="M11">2</metric>
+              <metric id="M12">0.65</metric>
+              <metric id="M13">1.43</metric>
+              <metric id="M14">0</metric>
+            </metrics>
+            <method_metrics method_count="7">
+              <method name="Batteau::Batteau()" line="10">
+                <complexity>1</complexity>
+                <statements>0</statements>
+                <maximum_depth>0</maximum_depth>
+                <calls>0</calls>
+              </method>
+              <method name="Batteau::Case()" line="20">
+                <complexity>3</complexity>
+                <statements>5</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>0</calls>
+              </method>
+              <method name="Batteau::Contient()" line="34">
+                <complexity>1</complexity>
+                <statements>1</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>0</calls>
+              </method>
+              <method name="Batteau::Taille()" line="15">
+                <complexity>1</complexity>
+                <statements>1</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>0</calls>
+              </method>
+              <method name="Batteau::TestFinish()" line="47">
+                <complexity>1</complexity>
+                <statements>1</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>1</calls>
+              </method>
+              <method name="Batteau::TestHit()" line="39">
+                <complexity>2</complexity>
+                <statements>4</statements>
+                <maximum_depth>2</maximum_depth>
+                <calls>1</calls>
+              </method>
+              <method name="Batteau::TestValid()" line="28">
+                <complexity>1</complexity>
+                <statements>2</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>1</calls>
+              </method>
+            </method_metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">9</block_depth>
+              <block_depth level="1">13</block_depth>
+              <block_depth level="2">1</block_depth>
+              <block_depth level="3">0</block_depth>
+              <block_depth level="4">0</block_depth>
+              <block_depth level="5">0</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+          <file file_name="Grille.cpp">
+            <metrics metric_count="15">
+              <metric id="M0">100</metric>
+              <metric id="M1">56</metric>
+              <metric id="M2">26.8</metric>
+              <metric id="M3">9.0</metric>
+              <metric id="M4">0</metric>
+              <metric id="M5">8.00</metric>
+              <metric id="M6">5.6</metric>
+              <metric id="M7">13</metric>
+              <metric id="M8">Grille::Ajoute()</metric>
+              <metric id="M9">5</metric>
+              <metric id="M10">22</metric>
+              <metric id="M11">3</metric>
+              <metric id="M12">1.21</metric>
+              <metric id="M13">3.00</metric>
+              <metric id="M14">0</metric>
+            </metrics>
+            <method_metrics method_count="8">
+              <method name="Grille::Affiche()" line="88">
+                <complexity>3</complexity>
+                <statements>6</statements>
+                <maximum_depth>2</maximum_depth>
+                <calls>1</calls>
+              </method>
+              <method name="Grille::AfficheLigne()" line="64">
+                <complexity>4</complexity>
+                <statements>8</statements>
+                <maximum_depth>3</maximum_depth>
+                <calls>1</calls>
+              </method>
+              <method name="Grille::Ajoute()" line="13">
+                <complexity>5</complexity>
+                <statements>12</statements>
+                <maximum_depth>3</maximum_depth>
+                <calls>4</calls>
+              </method>
+              <method name="Grille::CaseJouable()" line="35">
+                <complexity>1</complexity>
+                <statements>2</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>0</calls>
+              </method>
+              <method name="Grille::Finish()" line="78">
+                <complexity>3</complexity>
+                <statements>4</statements>
+                <maximum_depth>3</maximum_depth>
+                <calls>2</calls>
+              </method>
+              <method name="Grille::Grille()" line="11">
+                <complexity>1</complexity>
+                <statements>0</statements>
+                <maximum_depth>0</maximum_depth>
+                <calls>0</calls>
+              </method>
+              <method name="Grille::Play()" line="40">
+                <complexity>4</complexity>
+                <statements>9</statements>
+                <maximum_depth>2</maximum_depth>
+                <calls>3</calls>
+              </method>
+              <method name="Grille::TestHit()" line="55">
+                <complexity>3</complexity>
+                <statements>4</statements>
+                <maximum_depth>3</maximum_depth>
+                <calls>2</calls>
+              </method>
+            </method_metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">11</block_depth>
+              <block_depth level="1">26</block_depth>
+              <block_depth level="2">15</block_depth>
+              <block_depth level="3">4</block_depth>
+              <block_depth level="4">0</block_depth>
+              <block_depth level="5">0</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+          <file file_name="Main.cpp">
+            <metrics metric_count="15">
+              <metric id="M0">22</metric>
+              <metric id="M1">6</metric>
+              <metric id="M2">16.7</metric>
+              <metric id="M3">59.1</metric>
+              <metric id="M4">0</metric>
+              <metric id="M5">0.00</metric>
+              <metric id="M6">0.0</metric>
+              <metric id="M7">16</metric>
+              <metric id="M8">main()</metric>
+              <metric id="M9">2</metric>
+              <metric id="M10">18</metric>
+              <metric id="M11">1</metric>
+              <metric id="M12">0.67</metric>
+              <metric id="M13">2.00</metric>
+              <metric id="M14">1</metric>
+            </metrics>
+            <method_metrics method_count="1">
+              <method name="main()" line="16">
+                <complexity>2</complexity>
+                <statements>4</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>5</calls>
+              </method>
+            </method_metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">2</block_depth>
+              <block_depth level="1">4</block_depth>
+              <block_depth level="2">0</block_depth>
+              <block_depth level="3">0</block_depth>
+              <block_depth level="4">0</block_depth>
+              <block_depth level="5">0</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+          <file file_name="Partie.cpp">
+            <metrics metric_count="15">
+              <metric id="M0">90</metric>
+              <metric id="M1">56</metric>
+              <metric id="M2">17.9</metric>
+              <metric id="M3">18.9</metric>
+              <metric id="M4">0</metric>
+              <metric id="M5">5.00</metric>
+              <metric id="M6">6.4</metric>
+              <metric id="M7">21</metric>
+              <metric id="M8">Partie::PlaceBateau()</metric>
+              <metric id="M9">5</metric>
+              <metric id="M10">45</metric>
+              <metric id="M11">3</metric>
+              <metric id="M12">1.27</metric>
+              <metric id="M13">3.17</metric>
+              <metric id="M14">1</metric>
+            </metrics>
+            <method_metrics method_count="6">
+              <method name="LireCase()" line="21">
+                <complexity>5</complexity>
+                <statements>12</statements>
+                <maximum_depth>2</maximum_depth>
+                <calls>5</calls>
+              </method>
+              <method name="Partie::Affiche()" line="61">
+                <complexity>1</complexity>
+                <statements>4</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>2</calls>
+              </method>
+              <method name="Partie::End()" line="87">
+                <complexity>1</complexity>
+                <statements>1</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>2</calls>
+              </method>
+              <method name="Partie::PlaceBateau()" line="36">
+                <complexity>5</complexity>
+                <statements>9</statements>
+                <maximum_depth>3</maximum_depth>
+                <calls>5</calls>
+              </method>
+              <method name="Partie::Start()" line="50">
+                <complexity>3</complexity>
+                <statements>6</statements>
+                <maximum_depth>3</maximum_depth>
+                <calls>3</calls>
+              </method>
+              <method name="Partie::Tour()" line="69">
+                <complexity>4</complexity>
+                <statements>12</statements>
+                <maximum_depth>2</maximum_depth>
+                <calls>4</calls>
+              </method>
+            </method_metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">12</block_depth>
+              <block_depth level="1">19</block_depth>
+              <block_depth level="2">23</block_depth>
+              <block_depth level="3">2</block_depth>
+              <block_depth level="4">0</block_depth>
+              <block_depth level="5">0</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+        </files>
+      </checkpoint>
+      <checkpoint checkpoint_name="Avant" checkpoint_date="2026-12-10" ignore_blank_lines="false" modified_complexity="false">
+        <files file_count="7">
+          <file file_name="Batteau.h">
+            <metrics metric_count="15">
+              <metric id="M0">18</metric>
+              <metric id="M1">9</metric>
+              <metric id="M2">0.0</metric>
+              <metric id="M3">0.0</metric>
+              <metric id="M4">1</metric>
+              <metric id="M5">0.00</metric>
+              <metric id="M6">0.0</metric>
+              <metric id="M7"></metric>
+              <metric id="M8"></metric>
+              <metric id="M9">0</metric>
+              <metric id="M10">6</metric>
+              <metric id="M11">1</metric>
+              <metric id="M12">0.89</metric>
+              <metric id="M13">0.00</metric>
+              <metric id="M14">0</metric>
+            </metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">1</block_depth>
+              <block_depth level="1">8</block_depth>
+              <block_depth level="2">0</block_depth>
+              <block_depth level="3">0</block_depth>
+              <block_depth level="4">0</block_depth>
+              <block_depth level="5">0</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+          <file file_name="Grille.h">
+            <metrics metric_count="15">
+              <metric id="M0">27</metric>
+              <metric id="M1">15</metric>
+              <metric id="M2">0.0</metric>
+              <metric id="M3">0.0</metric>
+              <metric id="M4">1</metric>
+              <metric id="M5">0.00</metric>
+              <metric id="M6">0.0</metric>
+              <metric id="M7"></metric>
+              <metric id="M8"></metric>
+              <metric id="M9">0</metric>
+              <metric id="M10">9</metric>
+              <metric id="M11">1</metric>
+              <metric id="M12">0.73</metric>
+              <metric id="M13">0.00</metric>
+              <metric id="M14">0</metric>
+            </metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">4</block_depth>
+              <block_depth level="1">11</block_depth>
+              <block_depth level="2">0</block_depth>
+              <block_depth level="3">0</block_depth>
+              <block_depth level="4">0</block_depth>
+              <block_depth level="5">0</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+          <file file_name="Partie.h">
+            <metrics metric_count="15">
+              <metric id="M0">15</metric>
+              <metric id="M1">7</metric>
+              <metric id="M2">0.0</metric>
+              <metric id="M3">0.0</metric>
+              <metric id="M4">1</metric>
+              <metric id="M5">0.00</metric>
+              <metric id="M6">0.0</metric>
+              <metric id="M7"></metric>
+              <metric id="M8"></metric>
+              <metric id="M9">0</metric>
+              <metric id="M10">8</metric>
+              <metric id="M11">1</metric>
+              <metric id="M12">0.71</metric>
+              <metric id="M13">0.00</metric>
+              <metric id="M14">0</metric>
+            </metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">2</block_depth>
+              <block_depth level="1">5</block_depth>
+              <block_depth level="2">0</block_depth>
+              <block_depth level="3">0</block_depth>
+              <block_depth level="4">0</block_depth>
+              <block_depth level="5">0</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+          <file file_name="Batteau.cpp">
+            <metrics metric_count="15">
+              <metric id="M0">36</metric>
+              <metric id="M1">17</metric>
+              <metric id="M2">5.9</metric>
+              <metric id="M3">0.0</metric>
+              <metric id="M4">0</metric>
+              <metric id="M5">6.00</metric>
+              <metric id="M6">1.5</metric>
+              <metric id="M7">26</metric>
+              <metric id="M8">Batteau::TestHit()</metric>
+              <metric id="M9">2</metric>
+              <metric id="M10">29</metric>
+              <metric id="M11">2</metric>
+              <metric id="M12">0.59</metric>
+              <metric id="M13">1.17</metric>
+              <metric id="M14">0</metric>
+            </metrics>
+            <method_metrics method_count="6">
+              <method name="Batteau::Batteau()" line="5">
+                <complexity>1</complexity>
+                <statements>0</statements>
+                <maximum_depth>0</maximum_depth>
+                <calls>0</calls>
+              </method>
+              <method name="Batteau::Contient()" line="21">
+                <complexity>1</complexity>
+                <statements>1</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>0</calls>
+              </method>
+              <method name="Batteau::Taille()" line="10">
+                <complexity>1</complexity>
+                <statements>1</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>0</calls>
+              </method>
+              <method name="Batteau::TestFinish()" line="34">
+                <complexity>1</complexity>
+                <statements>1</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>1</calls>
+              </method>
+              <method name="Batteau::TestHit()" line="26">
+                <complexity>2</complexity>
+                <statements>4</statements>
+                <maximum_depth>2</maximum_depth>
+                <calls>1</calls>
+              </method>
+              <method name="Batteau::TestValid()" line="15">
+                <complexity>1</complexity>
+                <statements>2</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>1</calls>
+              </method>
+            </method_metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">8</block_depth>
+              <block_depth level="1">8</block_depth>
+              <block_depth level="2">1</block_depth>
+              <block_depth level="3">0</block_depth>
+              <block_depth level="4">0</block_depth>
+              <block_depth level="5">0</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+          <file file_name="Grille.cpp">
+            <metrics metric_count="15">
+              <metric id="M0">86</metric>
+              <metric id="M1">51</metric>
+              <metric id="M2">35.3</metric>
+              <metric id="M3">0.0</metric>
+              <metric id="M4">0</metric>
+              <metric id="M5">6.00</metric>
+              <metric id="M6">7.0</metric>
+              <metric id="M7">8</metric>
+              <metric id="M8">Grille::Play()</metric>
+              <metric id="M9">9</metric>
+              <metric id="M10">15</metric>
+              <metric id="M11">4</metric>
+              <metric id="M12">1.51</metric>
+              <metric id="M13">5.17</metric>
+              <metric id="M14">0</metric>
+            </metrics>
+            <method_metrics method_count="6">
+              <method name="Grille::Affiche()" line="66">
+                <complexity>6</complexity>
+                <statements>13</statements>
+                <maximum_depth>4</maximum_depth>
+                <calls>1</calls>
+              </method>
+              <method name="Grille::Ajoute()" line="8">
+                <complexity>9</complexity>
+                <statements>12</statements>
+                <maximum_depth>4</maximum_depth>
+                <calls>4</calls>
+              </method>
+              <method name="Grille::Finish()" line="57">
+                <complexity>3</complexity>
+                <statements>4</statements>
+                <maximum_depth>3</maximum_depth>
+                <calls>2</calls>
+              </method>
+              <method name="Grille::Grille()" line="6">
+                <complexity>1</complexity>
+                <statements>0</statements>
+                <maximum_depth>0</maximum_depth>
+                <calls>0</calls>
+              </method>
+              <method name="Grille::Play()" line="32">
+                <complexity>9</complexity>
+                <statements>9</statements>
+                <maximum_depth>2</maximum_depth>
+                <calls>2</calls>
+              </method>
+              <method name="Grille::TestHit()" line="47">
+                <complexity>3</complexity>
+                <statements>4</statements>
+                <maximum_depth>3</maximum_depth>
+                <calls>2</calls>
+              </method>
+            </method_metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">9</block_depth>
+              <block_depth level="1">20</block_depth>
+              <block_depth level="2">12</block_depth>
+              <block_depth level="3">7</block_depth>
+              <block_depth level="4">3</block_depth>
+              <block_depth level="5">0</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+          <file file_name="Main.cpp">
+            <metrics metric_count="15">
+              <metric id="M0">9</metric>
+              <metric id="M1">6</metric>
+              <metric id="M2">16.7</metric>
+              <metric id="M3">0.0</metric>
+              <metric id="M4">0</metric>
+              <metric id="M5">0.00</metric>
+              <metric id="M6">0.0</metric>
+              <metric id="M7">3</metric>
+              <metric id="M8">main()</metric>
+              <metric id="M9">2</metric>
+              <metric id="M10">5</metric>
+              <metric id="M11">1</metric>
+              <metric id="M12">0.67</metric>
+              <metric id="M13">2.00</metric>
+              <metric id="M14">1</metric>
+            </metrics>
+            <method_metrics method_count="1">
+              <method name="main()" line="3">
+                <complexity>2</complexity>
+                <statements>4</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>5</calls>
+              </method>
+            </method_metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">2</block_depth>
+              <block_depth level="1">4</block_depth>
+              <block_depth level="2">0</block_depth>
+              <block_depth level="3">0</block_depth>
+              <block_depth level="4">0</block_depth>
+              <block_depth level="5">0</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+          <file file_name="Partie.cpp">
+            <metrics metric_count="15">
+              <metric id="M0">76</metric>
+              <metric id="M1">64</metric>
+              <metric id="M2">29.7</metric>
+              <metric id="M3">2.6</metric>
+              <metric id="M4">0</metric>
+              <metric id="M5">4.00</metric>
+              <metric id="M6">10.2</metric>
+              <metric id="M7">54</metric>
+              <metric id="M8">Partie::Tour()</metric>
+              <metric id="M9">9</metric>
+              <metric id="M10">37</metric>
+              <metric id="M11">5</metric>
+              <metric id="M12">1.95</metric>
+              <metric id="M13">4.60</metric>
+              <metric id="M14">1</metric>
+            </metrics>
+            <method_metrics method_count="5">
+              <method name="LireCase()" line="10">
+                <complexity>5</complexity>
+                <statements>12</statements>
+                <maximum_depth>2</maximum_depth>
+                <calls>5</calls>
+              </method>
+              <method name="Partie::Affiche()" line="46">
+                <complexity>1</complexity>
+                <statements>4</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>2</calls>
+              </method>
+              <method name="Partie::End()" line="73">
+                <complexity>1</complexity>
+                <statements>1</statements>
+                <maximum_depth>1</maximum_depth>
+                <calls>2</calls>
+              </method>
+              <method name="Partie::Start()" line="25">
+                <complexity>7</complexity>
+                <statements>14</statements>
+                <maximum_depth>5</maximum_depth>
+                <calls>7</calls>
+              </method>
+              <method name="Partie::Tour()" line="54">
+                <complexity>9</complexity>
+                <statements>22</statements>
+                <maximum_depth>4</maximum_depth>
+                <calls>4</calls>
+              </method>
+            </method_metrics>
+            <block_depths depth_count="10">
+              <block_depth level="0">11</block_depth>
+              <block_depth level="1">16</block_depth>
+              <block_depth level="2">15</block_depth>
+              <block_depth level="3">10</block_depth>
+              <block_depth level="4">11</block_depth>
+              <block_depth level="5">1</block_depth>
+              <block_depth level="6">0</block_depth>
+              <block_depth level="7">0</block_depth>
+              <block_depth level="8">0</block_depth>
+              <block_depth level="9+">0</block_depth>
+            </block_depths>
+          </file>
+        </files>
+      </checkpoint>
+    </checkpoints>
+  </project>
+</sourcemonitor_metrics>

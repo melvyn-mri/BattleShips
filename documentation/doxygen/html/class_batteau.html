@@ -1,0 +1,510 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>BattleShips: Référence de la classe Batteau</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">BattleShips
+   </div>
+   <div id="projectbrief">Bataille navale en console a deux joueurs</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Recherche" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_batteau.html','','class_batteau-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Référence de la classe Batteau</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Un bateau occupe une ligne droite de cases, de (l1,c1) a (l2,c2) inclus.  
+ <a href="#details">Plus de détails...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_batteau_8h_source.html">Batteau.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Fonctions membres publiques</h2></td></tr>
+<tr class="memitem:a00f7cf4e6c14305e6ea2a52a97c54a79" id="r_a00f7cf4e6c14305e6ea2a52a97c54a79"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a00f7cf4e6c14305e6ea2a52a97c54a79">Batteau</a> (int l1, int c1, int l2, int c2)</td></tr>
+<tr class="memdesc:a00f7cf4e6c14305e6ea2a52a97c54a79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cree un bateau entre deux cases, dans n'importe quel ordre.  <br /></td></tr>
+<tr class="memitem:a0ccd759aa91fdb9abd8bf6c50b60e64e" id="r_a0ccd759aa91fdb9abd8bf6c50b60e64e"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a0ccd759aa91fdb9abd8bf6c50b60e64e">Taille</a> () const</td></tr>
+<tr class="memdesc:a0ccd759aa91fdb9abd8bf6c50b60e64e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nombre de cases occupees par le bateau.  <br /></td></tr>
+<tr class="memitem:a67bb5ddb39cac2475740b996a24f51df" id="r_a67bb5ddb39cac2475740b996a24f51df"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a67bb5ddb39cac2475740b996a24f51df">Case</a> (int i, int &amp;l, int &amp;c) const</td></tr>
+<tr class="memdesc:a67bb5ddb39cac2475740b996a24f51df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Donne la i-eme case du bateau, en partant de sa premiere case.  <br /></td></tr>
+<tr class="memitem:a1b73111b1a122b6baa27011fa4f9808f" id="r_a1b73111b1a122b6baa27011fa4f9808f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1b73111b1a122b6baa27011fa4f9808f">TestValid</a> (int taille, int n) const</td></tr>
+<tr class="memdesc:a1b73111b1a122b6baa27011fa4f9808f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifie que le bateau est droit, de la bonne taille et dans la grille.  <br /></td></tr>
+<tr class="memitem:a2f15de011e722a82741d098a017b3001" id="r_a2f15de011e722a82741d098a017b3001"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2f15de011e722a82741d098a017b3001">Contient</a> (int l, int c) const</td></tr>
+<tr class="memdesc:a2f15de011e722a82741d098a017b3001"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indique si une case fait partie du bateau.  <br /></td></tr>
+<tr class="memitem:a66ef79d501079550ba6fc48bde430d07" id="r_a66ef79d501079550ba6fc48bde430d07"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a66ef79d501079550ba6fc48bde430d07">TestHit</a> (int l, int c)</td></tr>
+<tr class="memdesc:a66ef79d501079550ba6fc48bde430d07"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enregistre un tir : compte un coup si la case est sur le bateau.  <br /></td></tr>
+<tr class="memitem:ae41cf095aa287caa5ce116a508ef1a8b" id="r_ae41cf095aa287caa5ce116a508ef1a8b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae41cf095aa287caa5ce116a508ef1a8b">TestFinish</a> () const</td></tr>
+<tr class="memdesc:ae41cf095aa287caa5ce116a508ef1a8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indique si le bateau est coule.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Attributs privés</h2></td></tr>
+<tr class="memitem:a1178e5b476fbae658b2f2099591317b6" id="r_a1178e5b476fbae658b2f2099591317b6"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a1178e5b476fbae658b2f2099591317b6">l1</a></td></tr>
+<tr class="memdesc:a1178e5b476fbae658b2f2099591317b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ligne de la premiere case (la plus petite).  <br /></td></tr>
+<tr class="memitem:a8c1a6158555d5f7aeb51ec4f875c7c78" id="r_a8c1a6158555d5f7aeb51ec4f875c7c78"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a8c1a6158555d5f7aeb51ec4f875c7c78">c1</a></td></tr>
+<tr class="memdesc:a8c1a6158555d5f7aeb51ec4f875c7c78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Colonne de la premiere case (la plus petite).  <br /></td></tr>
+<tr class="memitem:ace891491e4d578b66f8868fc3bd96411" id="r_ace891491e4d578b66f8868fc3bd96411"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ace891491e4d578b66f8868fc3bd96411">l2</a></td></tr>
+<tr class="memdesc:ace891491e4d578b66f8868fc3bd96411"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ligne de la derniere case.  <br /></td></tr>
+<tr class="memitem:a4eb1aad35d0b9c671fe4a5a42c81e1ea" id="r_a4eb1aad35d0b9c671fe4a5a42c81e1ea"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a4eb1aad35d0b9c671fe4a5a42c81e1ea">c2</a></td></tr>
+<tr class="memdesc:a4eb1aad35d0b9c671fe4a5a42c81e1ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Colonne de la derniere case.  <br /></td></tr>
+<tr class="memitem:a8f221de208379ff8878cc8f1bed51743" id="r_a8f221de208379ff8878cc8f1bed51743"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a8f221de208379ff8878cc8f1bed51743">hits</a> = 0</td></tr>
+<tr class="memdesc:a8f221de208379ff8878cc8f1bed51743"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nombre de coups recus.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Description détaillée</h2>
+<div class="textblock"><p>Un bateau occupe une ligne droite de cases, de (l1,c1) a (l2,c2) inclus. </p>
+<p>Les coordonnees sont des indices a partir de 0 (ligne A = 0, colonne 1 = 0). Le bateau compte les coups recus pour savoir s'il est coule. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Documentation des constructeurs et destructeur</h2>
+<a id="a00f7cf4e6c14305e6ea2a52a97c54a79" name="a00f7cf4e6c14305e6ea2a52a97c54a79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00f7cf4e6c14305e6ea2a52a97c54a79">&#9670;&#160;</a></span>Batteau()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Batteau::Batteau </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>l1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>c1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>l2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>c2</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cree un bateau entre deux cases, dans n'importe quel ordre. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l1</td><td>Ligne de la premiere case. </td></tr>
+    <tr><td class="paramname">c1</td><td>Colonne de la premiere case. </td></tr>
+    <tr><td class="paramname">l2</td><td>Ligne de la derniere case. </td></tr>
+    <tr><td class="paramname">c2</td><td>Colonne de la derniere case. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentation des fonctions membres</h2>
+<a id="a67bb5ddb39cac2475740b996a24f51df" name="a67bb5ddb39cac2475740b996a24f51df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67bb5ddb39cac2475740b996a24f51df">&#9670;&#160;</a></span>Case()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Batteau::Case </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>c</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Donne la i-eme case du bateau, en partant de sa premiere case. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir"></td><td class="paramname">i</td><td>Indice de la case, de 0 a <a class="el" href="#a0ccd759aa91fdb9abd8bf6c50b60e64e" title="Nombre de cases occupees par le bateau.">Taille()</a> - 1. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">l</td><td>Ligne de la case. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">c</td><td>Colonne de la case. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a2f15de011e722a82741d098a017b3001" name="a2f15de011e722a82741d098a017b3001"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f15de011e722a82741d098a017b3001">&#9670;&#160;</a></span>Contient()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Batteau::Contient </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>c</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Indique si une case fait partie du bateau. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ligne de la case. </td></tr>
+    <tr><td class="paramname">c</td><td>Colonne de la case. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>true si la case est sur le bateau. </dd></dl>
+
+</div>
+</div>
+<a id="a0ccd759aa91fdb9abd8bf6c50b60e64e" name="a0ccd759aa91fdb9abd8bf6c50b60e64e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ccd759aa91fdb9abd8bf6c50b60e64e">&#9670;&#160;</a></span>Taille()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Batteau::Taille </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Nombre de cases occupees par le bateau. </p>
+<dl class="section return"><dt>Renvoie</dt><dd>La taille du bateau. </dd></dl>
+
+</div>
+</div>
+<a id="ae41cf095aa287caa5ce116a508ef1a8b" name="ae41cf095aa287caa5ce116a508ef1a8b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae41cf095aa287caa5ce116a508ef1a8b">&#9670;&#160;</a></span>TestFinish()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Batteau::TestFinish </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Indique si le bateau est coule. </p>
+<dl class="section return"><dt>Renvoie</dt><dd>true si toutes ses cases ont ete touchees. </dd></dl>
+
+</div>
+</div>
+<a id="a66ef79d501079550ba6fc48bde430d07" name="a66ef79d501079550ba6fc48bde430d07"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66ef79d501079550ba6fc48bde430d07">&#9670;&#160;</a></span>TestHit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Batteau::TestHit </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>c</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Enregistre un tir : compte un coup si la case est sur le bateau. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ligne visee. </td></tr>
+    <tr><td class="paramname">c</td><td>Colonne visee. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>true si le bateau est touche. </dd></dl>
+
+</div>
+</div>
+<a id="a1b73111b1a122b6baa27011fa4f9808f" name="a1b73111b1a122b6baa27011fa4f9808f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b73111b1a122b6baa27011fa4f9808f">&#9670;&#160;</a></span>TestValid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Batteau::TestValid </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>taille</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifie que le bateau est droit, de la bonne taille et dans la grille. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">taille</td><td>Taille attendue. </td></tr>
+    <tr><td class="paramname">n</td><td>Cote de la grille (n x n). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>true si le placement est valide. </dd></dl>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Documentation des données membres</h2>
+<a id="a8c1a6158555d5f7aeb51ec4f875c7c78" name="a8c1a6158555d5f7aeb51ec4f875c7c78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c1a6158555d5f7aeb51ec4f875c7c78">&#9670;&#160;</a></span>c1</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Batteau::c1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Colonne de la premiere case (la plus petite). </p>
+
+</div>
+</div>
+<a id="a4eb1aad35d0b9c671fe4a5a42c81e1ea" name="a4eb1aad35d0b9c671fe4a5a42c81e1ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4eb1aad35d0b9c671fe4a5a42c81e1ea">&#9670;&#160;</a></span>c2</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Batteau::c2</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Colonne de la derniere case. </p>
+
+</div>
+</div>
+<a id="a8f221de208379ff8878cc8f1bed51743" name="a8f221de208379ff8878cc8f1bed51743"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f221de208379ff8878cc8f1bed51743">&#9670;&#160;</a></span>hits</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Batteau::hits = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Nombre de coups recus. </p>
+
+</div>
+</div>
+<a id="a1178e5b476fbae658b2f2099591317b6" name="a1178e5b476fbae658b2f2099591317b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1178e5b476fbae658b2f2099591317b6">&#9670;&#160;</a></span>l1</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Batteau::l1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ligne de la premiere case (la plus petite). </p>
+
+</div>
+</div>
+<a id="ace891491e4d578b66f8868fc3bd96411" name="ace891491e4d578b66f8868fc3bd96411"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace891491e4d578b66f8868fc3bd96411">&#9670;&#160;</a></span>l2</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Batteau::l2</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ligne de la derniere case. </p>
+
+</div>
+</div>
+<hr/>La documentation de cette classe a été générée à partir des fichiers suivants :<ul>
+<li><a class="el" href="_batteau_8h_source.html">Batteau.h</a></li>
+<li><a class="el" href="_batteau_8cpp.html">Batteau.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_batteau.html">Batteau</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

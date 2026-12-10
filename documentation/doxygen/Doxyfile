@@ -1,9 +1,11 @@
-# Configuration Doxygen (https://www.doxygen.nl). Generer la doc : doxygen Doxyfile
+# Configuration Doxygen (https://www.doxygen.nl).
+# Generer la doc depuis la racine du depot : doxygen documentation/doxygen/Doxyfile
+# Les chemins sont relatifs au dossier d'ou on lance doxygen (la racine).
 # Seules les options qui different des valeurs par defaut sont listees.
 PROJECT_NAME           = "BattleShips"
 PROJECT_BRIEF          = "Bataille navale en console a deux joueurs"
 OUTPUT_LANGUAGE        = French
-OUTPUT_DIRECTORY       = docs
+OUTPUT_DIRECTORY       = documentation/doxygen
 INPUT                  = .
 FILE_PATTERNS          = *.h *.cpp
 RECURSIVE              = NO
@@ -12,5 +14,5 @@ EXTRACT_PRIVATE        = YES
 EXTRACT_STATIC         = YES
 WARN_IF_UNDOCUMENTED   = YES
 GENERATE_HTML          = YES
-# PDF : passer a YES puis lancer make.bat dans docs/latex (necessite LaTeX)
+# PDF : passer a YES puis lancer make.bat dans documentation/doxygen/latex (necessite LaTeX)
 GENERATE_LATEX         = NO
