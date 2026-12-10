@@ -14,20 +14,17 @@ bool Grille::Ajoute(const Batteau& b, int taille) {
 	if (!b.TestValid(taille, N)) {
 		return false;
 	}
-	// V2RIFIE TOUTES LES CASES AVANT D EN MODIFIER UNE SEULE.
-	for (int l = 0; l < N; l++) {
-		for (int c = 0; c < N; c++) {
-			if (b.Contient(l, c) && mat[l][c]!= EAU) {
-				return false;
-			}
+	// Vérifie toutes les cases avant d'en modifier une seule.
+	int l, c;
+	for (int i = 0; i < taille; i++) {
+		b.Case(i, l, c);
+		if (mat[l][c] != EAU) {
+			return false;
 		}
 	}
-	for (int l = 0; l < N; l++) {
-		for (int c = 0; c < N; c++) {
-			if (b.Contient(l, c)) {
-				mat[l][c]= BATEAU;
-			}
-		}
+	for (int i = 0; i < taille; i++) {
+		b.Case(i, l, c);
+		mat[l][c] = BATEAU;
 	}
 
 	flotte.push_back(b);
@@ -41,7 +38,7 @@ bool Grille::CaseJouable(int l, int c) const {
 }
 
 Grille::Resultat Grille::Play(int l, int c) {
-	if (l < 0 || l >= N || c < 0 || c >= N || mat[l][c]==RATE || mat[l][c]==TOUCHE) {
+	if (!CaseJouable(l, c)) {
 		return INVALIDE;
 	}
 
@@ -84,13 +81,13 @@ bool Grille::Finish() const{
 			return false;
 		}
 	}
-	// Une grille sans bateaux n'est pas "perdue", la partie n'a pas encore commenc�.
+	// Une grille sans bateaux n'est pas "perdue", la partie n'a pas encore commencé.
 	return !flotte.empty();
 }
 
 void Grille::Affiche(bool cacher)const {
 	
-	cout << "  ";
+	cout << "   "; // meme largeur que " A " en debut de ligne
 	for (int c = 0; c < N; c++) {
 		cout << (c+1) %10<<' '; // Pour l'allignement, cela affiche 0 au lieu de 10.
 	}

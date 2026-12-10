@@ -12,17 +12,14 @@
   *
   * Le joueur y place ses bateaux, puis l'adversaire tire dessus avec Play().
   */
-
-
-using namespace std;
 class Grille
 {
 public :
 	static const int N = 10; ///< Cote de la grille (N x N).
 	/// @brief Etat d'une case de la grille.
 
-	enum Etat { EAU,	///< Case vide, pas encore visée.
-		BATEAU,		 ///< Case occupée par un bateau, pas encore visée.
+	enum Etat { EAU,	///< Case vide, pas encore visÃ©e.
+		BATEAU,		 ///< Case occupÃ©e par un bateau, pas encore visÃ©e.
 		RATE,			///< Tir sur une case vide.
 		TOUCHE};		///<Tir sur un bateau.
 
@@ -66,8 +63,8 @@ public :
 	Grille();
 
 private :
-	vector<Batteau> flotte;///<Batteaux placés sur la grille.
-	vector<vector<int>> mat;	///< Etat de chaque case de la grille (EAU, BATEAU, RATE, TOUCHE).
+	std::vector<Batteau> flotte;///<Batteaux placÃ©s sur la grille.
+	std::vector<std::vector<int>> mat;	///< Etat de chaque case de la grille (EAU, BATEAU, RATE, TOUCHE).
 
 	/**
 	 * @brief Cherche le bateau touche par un tir et lui compte le coup.
