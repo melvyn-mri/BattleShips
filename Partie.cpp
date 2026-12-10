@@ -9,7 +9,7 @@
 #include <string>
 
 /// Tailles des bateaux de chaque flotte, dans l'ordre de placement.
-static const int TAILLES[] = { 5, 4, 3, 3, 2 };
+static const int TAILLES[] = {5,4,3,3,2 };
 
 /**
  * @brief Lit une case saisie au clavier, du type "B7" (ligne A-J, colonne 1-10).
@@ -54,7 +54,10 @@ void Partie::Start()
 		for (int taille : TAILLES)
 			PlaceBateau(j, taille);
 		grilles[j].Affiche(false);
+
+
 		std::cout << std::string(40, '\n'); // cache la grille avant que l'autre joueur arrive
+
 	}
 }
 
@@ -68,6 +71,11 @@ void Partie::Affiche(int j) const
 
 void Partie::Tour(int j)
 {
+
+	std::cout << "Joueur " << j + 1 << ", appuyez sur ENTREE pour passer a votre tour.\n";
+	std::cin.ignore();
+	std::cin.get(); // attend que le joueur appuie sur une touche pour passer à son tour
+
 	// Un message par valeur de Grille::Resultat, dans le meme ordre que l'enum.
 	static const char* const MESSAGES[] = {
 		"Case invalide ou deja visee.\n", "A l'eau.\n", "Touche !\n", "Touche, coule !\n"
@@ -78,6 +86,10 @@ void Partie::Tour(int j)
 		std::cout << "Joueur " << j + 1 << ", case a viser : ";
 		int l, c;
 		r = LireCase(l, c) ? grilles[1 - j].Play(l, c) : Grille::INVALIDE;
+
+		if (r != Grille::INVALIDE) {	// cela ne saute pas des lignes si la case est invalide, pour que le joueur voie les possibilités
+			std::cout << std::string(40, '\n');
+		}
 		std::cout << MESSAGES[r];
 	} while (r == Grille::INVALIDE);
 	if (grilles[1 - j].Finish())
