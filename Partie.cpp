@@ -68,19 +68,18 @@ void Partie::Affiche(int j) const
 
 void Partie::Tour(int j)
 {
+	// Un message par valeur de Grille::Resultat, dans le meme ordre que l'enum.
+	static const char* const MESSAGES[] = {
+		"Case invalide ou deja visee.\n", "A l'eau.\n", "Touche !\n", "Touche, coule !\n"
+	};
 	Affiche(j);
-	for (;;) {
+	Grille::Resultat r;
+	do { // une case invalide ou deja visee : le joueur rejoue
 		std::cout << "Joueur " << j + 1 << ", case a viser : ";
 		int l, c;
-		Grille::Resultat r = LireCase(l, c) ? grilles[1 - j].Play(l, c) : Grille::INVALIDE;
-		switch (r) {
-		case Grille::INVALIDE: std::cout << "Case invalide ou deja visee.\n"; continue; // le joueur rejoue
-		case Grille::A_L_EAU:  std::cout << "A l'eau.\n"; break;
-		case Grille::TOUCHE_:  std::cout << "Touche !\n"; break;
-		case Grille::COULE:    std::cout << "Touche, coule !\n"; break;
-		}
-		break;
-	}
+		r = LireCase(l, c) ? grilles[1 - j].Play(l, c) : Grille::INVALIDE;
+		std::cout << MESSAGES[r];
+	} while (r == Grille::INVALIDE);
 	if (grilles[1 - j].Finish())
 		std::cout << "\n*** Le joueur " << j + 1 << " a gagne ! ***\n";
 }
